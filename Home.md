@@ -9,6 +9,14 @@ Explore a world of data structures in Swift. Learn how to use data structures to
 * iOS 8.0+ / Mac OS X 10.9+
 * Xcode 7.2+
 
+## Communication
+
+- If you **need help**, use [Stack Overflow](http://stackoverflow.com/questions/tagged/cosmicmind). (Tag 'cosmicmind')
+- If you'd like to **ask a general question**, use [Stack Overflow](http://stackoverflow.com/questions/tagged/cosmicmind).
+- If you **found a bug**, _and can provide steps to reliably reproduce it_, open an issue.
+- If you **have a feature request**, open an issue.
+- If you **want to contribute**, submit a pull request.
+
 ## Installation
 
 > **Embedded frameworks require a minimum deployment target of iOS 8 or OS X Mavericks (10.9).**
@@ -57,15 +65,15 @@ The above examples are quite simple. They use basic calculations to determine th
 ```swift
 let die: Array<Int> = Array<Int>(arrayLiteral: 1, 2, 3, 4, 5, 6)
 
-let probabilityOfX: Double = purchased.probabilityOf { (number: Int) in
-	if 1 < number && 0 == number % 3 {
+let probabilityOfX: Double = die.probabilityOf { (number: Int) in
+	if 5 < number || 0 == number % 3 {
 		// Do more.
 		return true
 	}
 	return false
 }
 
-if 33.33 < probabilityOfX {
+if 0.33 < probabilityOfX {
 	// Do something.
 }
 ```
