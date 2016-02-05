@@ -1,5 +1,9 @@
 Algorithm is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.0.4
+
+* Updated PodSpec.
+
 ## 1.0.3
 
 * To make it easier for searching Stack Overflow, the tag name is now 'cosmicmind'. 
