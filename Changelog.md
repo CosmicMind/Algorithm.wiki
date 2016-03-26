@@ -1,5 +1,9 @@
 Algorithm is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.0.6
+
+* Removed c-style for loops.
+
 ## 1.0.5
 
 * Added Contributing.md file.
