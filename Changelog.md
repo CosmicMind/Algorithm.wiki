@@ -2,7 +2,7 @@ Algorithm is a growing project and will encounter changes throughout its develop
 
 ## 1.0.6
 
-* Removed c-style for loops.
+* Removed c-style ```for``` loops.
 
 ## 1.0.5
 
