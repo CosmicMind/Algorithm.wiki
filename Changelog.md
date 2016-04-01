@@ -1,5 +1,9 @@
 Algorithm is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.0.7
+
+* Removed c-style code.
+
 ## 1.0.6
 
 * Removed c-style ```for``` loops.
