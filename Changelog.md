@@ -2,7 +2,7 @@ Algorithm is a growing project and will encounter changes throughout its develop
 
 ## 1.0.8
 
-* Updated README.
+* Updated documentation at [Algorithm](http://www.cosmicmind.io/algorithm).
 
 ## 1.0.7
 
