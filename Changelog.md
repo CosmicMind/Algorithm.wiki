@@ -1,5 +1,9 @@
 Algorithm is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.0.0
+
+* Algorithm 2 release with Swift 3 support. 
+
 ## 1.0.8
 
 * Updated documentation at [Algorithm](http://www.cosmicmind.io/algorithm).
