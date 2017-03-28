@@ -1,5 +1,9 @@
 Algorithm is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.0.3
+
+* Updated for Xcode 8.3.
+
 ## 2.0.2
 
 * [PR-4](https://github.com/CosmicMind/Algorithm/pull/4): Refactor that simplifies code logic. 
